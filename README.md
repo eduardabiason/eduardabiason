@@ -1,5 +1,4 @@
-## Hi there 👋
-
+Backend: Java, Spring Boot, Node.js, SQL e APIs REST ☕ | Foco em dados e segurança 🔒 | Eng. de Software @ UnB | CJR
 <!--
 **eduardabiason/eduardabiason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
