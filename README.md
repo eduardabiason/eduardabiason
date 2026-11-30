@@ -1,15 +1,20 @@
-# Backend: Java, Spring Boot, Node.js, SQL e APIs REST ☕ | Foco em dados e segurança 🔒 | Eng. de Software @ UnB | CJR
-<!--
-**eduardabiason/eduardabiason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Oi, eu sou a Duda</h1>
 
-Here are some ideas to get you started:
+<p>
+  Estudante de Engenharia de Software na UnB • Dev na CJR<br>
+  Foco em backend com Java e Node.js, dados e segurança
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Estudando
+
+- ☕ **Java** (POO, coleções, streams, testes)
+- 🍃 **Spring Boot** (APIs REST, JPA, Spring Security)
+- 🐘 **SQL e PostgreSQL**
+- 🟨 **JavaScript + NestJS**
+- 🔒 **Segurança de aplicações** (OWASP, criptografia)
+
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,ts,js,postgres,git" />
+</p>
